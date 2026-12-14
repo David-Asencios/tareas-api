@@ -1,0 +1,45 @@
+### Build ###
+target/
+out/
+build/
+bin/
+*.class
+
+### Maven Wrapper (tipo only-script: el jar no se versiona) ###
+.mvn/wrapper/maven-wrapper.jar
+
+### IDE ###
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+### Sistema operativo ###
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+### Logs y archivos temporales ###
+*.log
+*.tmp
+*.bak
+*.swp
+hs_err_pid*
+replay_pid*
+*.hprof
+
+### Credenciales y configuración local ###
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+application-secret.yml
+*.pem
+*.key
+*.p12
+*.jks
