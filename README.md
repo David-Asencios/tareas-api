@@ -5,6 +5,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-HS256-black)
 ![Tests](https://img.shields.io/badge/tests-6%20passing-brightgreen)
+[![CI](https://github.com/David-Asencios/tareas-api/actions/workflows/ci.yml/badge.svg)](https://github.com/David-Asencios/tareas-api/actions/workflows/ci.yml)
 
 API RESTful para gestión de tareas personales con autenticación **JWT**. Cada usuario
 se registra, inicia sesión y administra únicamente sus propias tareas.
